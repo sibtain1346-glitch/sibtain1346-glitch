@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Hey, I'm Sibtain 👋</h1>
+  <h1>Hey, I'm Agha Sibtain 👋</h1>
   <p><strong>Browser game creator · Interactive web experiences</strong></p>
   <p>I build responsive, approachable games for the web — from neon platform adventures to quick-fire puzzles.</p>
 </div>
