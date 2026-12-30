@@ -1,23 +1,29 @@
 <div align="center">
-  <h1>Hey, I'm @sibtain1346-glitch 👋</h1>
-  <p><strong>Building browser games and interactive web experiences.</strong></p>
-  <p><a href="https://github.com/sibtain1346-glitch/2d-platformer-game">Explore Skybound →</a></p>
+  <h1>Hey, I'm Sibtain 👋</h1>
+  <p><strong>Browser game creator · Interactive web experiences</strong></p>
+  <p>I build responsive, approachable games for the web — from neon platform adventures to quick-fire puzzles.</p>
 </div>
 
-## About
-
-I create browser-based games and interactive experiences with a focus on responsive, approachable gameplay.
-
-## Featured project
+## 🕹️ Featured project
 
 ### [Skybound — 2D Platformer](https://github.com/sibtain1346-glitch/2d-platformer-game)
 
-A neon-styled platform adventure featuring three worlds, collectibles, enemies, checkpoints, double jumps, dashes, and mobile touch controls. The repository includes standard and enhanced game builds.
+A neon-styled platform adventure across three worlds. Explore, collect, dodge enemies, hit checkpoints, and use double jumps and dashes. Includes mobile touch controls, plus standard and enhanced game builds.
 
-## Tools I use
+## 🚀 More games
+
+| Project | About |
+| --- | --- |
+| [Advanced Space Shooter](https://github.com/sibtain1346-glitch/advanced-space-shooter) | Blast through waves, upgrade your fighter, and face colossal bosses. |
+| [2048 Puzzle Game](https://github.com/sibtain1346-glitch/2048-puzzle-game) | Merge tiles, chase a high score, and play anywhere. |
+| [Checkers Game](https://github.com/sibtain1346-glitch/checkers-game) | A browser-based checkers game with computer and local two-player modes. |
+
+## 🧰 Tools
 
 `HTML` · `CSS` · `JavaScript` · `Canvas API`
 
 ---
 
-Thanks for stopping by!
+<div align="center">
+  <sub>Thanks for stopping by — have fun exploring!</sub>
+</div>
